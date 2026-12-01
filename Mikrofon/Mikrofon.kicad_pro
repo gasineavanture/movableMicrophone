@@ -495,7 +495,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "VezjeCelo.kicad_pro",
+    "filename": "Mikrofon.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -513,7 +513,7 @@
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 2147483647,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.25,
+        "track_width": 1.0,
         "tuning_profile": "",
         "via_diameter": 0.8,
         "via_drill": 0.4,
@@ -672,8 +672,8 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "VezjeCelo.kicad_sch",
-        "name": "VezjeCelo",
+        "filename": "Mikrofon.kicad_sch",
+        "name": "Mikrofon",
         "uuid": "3521b905-d7c6-4a57-81b2-5e47f13987a1"
       }
     ],
@@ -683,7 +683,7 @@
   "sheets": [
     [
       "3521b905-d7c6-4a57-81b2-5e47f13987a1",
-      "VezjeCelo"
+      "Mikrofon"
     ]
   ],
   "text_variables": {},

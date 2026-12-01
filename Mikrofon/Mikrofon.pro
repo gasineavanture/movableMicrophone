@@ -3,8 +3,8 @@ version=1
 last_client=kicad
 [general]
 version=1
-RootSch=Motor_Controller_XIAO_ESP32_S3.sch
-BoardNm=Motor_Controller_XIAO_ESP32_S3.kicad_pcb
+RootSch=Mikrofon.sch
+BoardNm=Mikrofon.kicad_pcb
 [pcbnew]
 version=1
 LastPaths=
