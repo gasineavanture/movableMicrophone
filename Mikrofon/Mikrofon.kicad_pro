@@ -533,8 +533,10 @@
       "idf": "",
       "netlist": "",
       "plot": "",
+      "pos_files": "",
       "specctra_dsn": "",
       "step": "",
+      "svg": "",
       "vrml": ""
     },
     "page_layout_descr_file": ""
@@ -677,7 +679,7 @@
         "uuid": "3521b905-d7c6-4a57-81b2-5e47f13987a1"
       }
     ],
-    "used_designators": "",
+    "used_designators": "#PWR25,SW2",
     "variants": []
   },
   "sheets": [
