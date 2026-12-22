@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "Mikrofon")(type "KiCad")(uri "${KIPRJMOD}/Mikrofon.pretty")(options "")(descr "Project-local footprints for Mikrofon"))
+)
